@@ -54,7 +54,7 @@ Let us presume that we’d like to examine the trends in lending patterns in Joh
 
 We could filter this nationwide dataset down to the county in question using the `county_code` field and then calculate the number of loans by year and purpose.
 
-A [quick web search](https://www.icip.iastate.edu/maps/refmaps/COFIPS) will reveal that Johnson County's unique identifier is 19103. If we visit the [official documentation]((https://ffiec.cfpb.gov/documentation/tools/data-browser/data-browser-filters#loan-purpose-loan_purpose)) for the HMDA database, we can find a dictionary explaining the meaning of each field. It shows that the `loan_purpose` field can have one of six values, each representing a different reason for the loan.
+A [quick web search](https://www.icip.iastate.edu/maps/refmaps/COFIPS) will reveal that Johnson County's unique identifier is 19103. If we visit the [official documentation](https://ffiec.cfpb.gov/documentation/tools/data-browser/data-browser-filters#loan-purpose-loan_purpose) for the HMDA database, we can find a dictionary explaining the meaning of each field. It shows that the `loan_purpose` field can have one of six values, each representing a different reason for the loan.
 
 [![HMDA docs](_static/hmda-docs.png)](https://ffiec.cfpb.gov/documentation/tools/data-browser/data-browser-filters#loan-purpose-loan_purpose)
 

@@ -1,7 +1,7 @@
 """Configuration file for the Sphinx documentation builder."""
 
-from typing import Any
 from datetime import datetime
+from typing import Any
 
 project = "First Athena Query"
 year = datetime.now().year
